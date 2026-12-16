@@ -1,3 +1,5 @@
+Moved to https://github.com/ahmadishamulayadyakmal/ml-metallurgy/tree/main/corrosion
+
 # Corroded Reinforcing Steel — Predicting Residual Yield Strength
 
 Predict the **residual engineering yield strength (MPa)** of corroded
